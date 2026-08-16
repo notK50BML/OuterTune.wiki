@@ -30,3 +30,7 @@ Custom accent colour: (Explained in settings) Use a specified colour instead of 
 Dark theme: Enables or disables the dark theme. If set to off, it switches to the light theme instead, which makes most UI elements white or a lighter colour. The "follow system" setting makes it follow the state of your operating system. 
 Pure black: Changes the colours of parts of the app from a dark grey to a pure black. This setting is best used on OLED (i.e. AMOLED or similar) displays for best effect. This setting does technically also save power, as does dark mode. 
 Arrange tabs: Reorder the bottom row tabs. You can both reorder their sequence and toggle them on or off. Clicking on the tab will show or hide it, while dragging them by the two-line handle lets you reorder them. The app requires a restart for the app to apply the changes. You will need to fully close the app, typically by opening the recents page (the square-shaped icon at the bottom of your screen, or swiping up from your home screen if you use gestures) and then closing the app there. If you are currently playing a song the song should stop playing. 
+
+High-resolution artwork: Enables fetching of higher-resolution thumbnails. This setting is strongly recommended to be left on. 
+
+Player background style: Allows you to change the background of the player to a specific style. 
