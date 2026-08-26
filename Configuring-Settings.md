@@ -33,4 +33,6 @@ Arrange tabs: Reorder the bottom row tabs. You can both reorder their sequence a
 
 High-resolution artwork: Enables fetching of higher-resolution thumbnails. This setting is strongly recommended to be left on. 
 
-Player background style: Allows you to change the background of the player to a specific style. 
+Player background style: Allows you to change the background of the player to a specific style. I recommend you try each of the styles to better experience them before choosing your preferred style. Some play backgrounds allow you to toggle contrast-colour lettering. This is highly encouraged. 
+
+
